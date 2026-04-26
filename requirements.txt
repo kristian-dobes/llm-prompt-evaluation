@@ -1,4 +1,4 @@
-deepeval
+deepeval==3.9.7
 openai
 pandas
 python-dotenv
