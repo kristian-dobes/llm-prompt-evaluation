@@ -1,6 +1,6 @@
 # LLM Prompt Evaluation Pipeline
 
-Evaluates LLM-generated workout plans using [DeepEval](https://github.com/confident-ai/deepeval) as an LLM-as-a-Judge framework. Single entry point: `llm_experiment_deepeval_notebook.ipynb`.
+Evaluates LLM-generated workout plans using [DeepEval](https://github.com/confident-ai/deepeval) as an LLM-as-a-Judge framework. Single entry point: `llm-prompt-evaluation.ipynb`.
 
 ## Setup
 
@@ -15,11 +15,19 @@ OPENAI_API_KEY=...           # DeepEval evaluation model
 OPENROUTER_API_KEY_MODEL=... # generation model via OpenRouter
 ```
 
-`.env` is created automatically on first run if it doesn't exist. On Google Colab, place it at `/content/.env`.
+`.env` is created automatically on first run if it doesn't exist.
 
 ## Running
 
-Open `llm_experiment_deepeval_notebook.ipynb` and run all cells top to bottom.
+**Option 1 — Google Colab (no local setup required)**
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://githubtocolab.com/kristian-dobes/llm-prompt-evaluation/blob/main/llm-prompt-evaluation.ipynb)
+
+Place your `.env` file at `/content/.env` before running, or set the API keys directly in the config cell.
+
+**Option 2 — Local**
+
+Open `llm-prompt-evaluation.ipynb` and run all cells top to bottom.
 
 **Prompts** — place `.txt` or `.md` files in `prompts/`, or add strings to `MANUAL_PROMPTS` in the notebook. Both sources are always combined.
 
