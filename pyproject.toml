@@ -13,4 +13,4 @@ quote-style = "double"
 indent-style = "space"
 
 [tool.ruff.lint.per-file-ignores]
-"llm_experiment_deepeval_notebook.ipynb" = ["E501"]
+"llm-prompt-evaluation.ipynb" = ["E501"]

@@ -5,7 +5,7 @@ Evaluates LLM-generated workout plans using [DeepEval](https://github.com/confid
 ## Setup
 
 ```bash
-pip install -U deepeval openai pandas python-dotenv
+pip install -r requirements.txt
 ```
 
 **API keys** — set them directly in the notebook's config cell, or via `.env` (cell values take priority):
