@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+.env
+.venv
+venv/
+ENV/
+env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# Data and results
+responses/
+evaluation_results/
+deepeval_results/
+prompts/
+
+# DeepEval
+.deepeval
+*deepeval*.csv
+
+# Ruff
+.ruff_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# # HTML exports
+# *.html
+
+# Logs
+*.log
+
+# Misc
+*.bak
+*.tmp
