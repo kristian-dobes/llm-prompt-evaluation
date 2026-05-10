@@ -1,4 +1,5 @@
 deepeval==3.9.7
 openai
+anthropic==0.100.0
 pandas
 python-dotenv
